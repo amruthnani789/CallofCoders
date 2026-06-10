@@ -1,0 +1,20 @@
+{
+  "appId": "io.callofcoders.app",
+  "appName": "Call of Coders",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#060c18",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "Dark",
+      "backgroundColor": "#060c18"
+    }
+  }
+}

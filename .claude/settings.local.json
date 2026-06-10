@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(wait)",
+      "Bash(node -e \"import\\('./src/db/schema.js'\\).then\\(m => { m.getDb\\(\\); console.log\\('DB OK'\\); process.exit\\(0\\); }\\).catch\\(e => { console.error\\('DB ERROR:', e.message\\); process.exit\\(1\\); }\\)\")",
+      "Bash(node *)",
+      "Bash(npm uninstall *)",
+      "Bash(curl -s http://localhost:3001/api/health)",
+      "Bash(kill %1)",
+      "Bash(npm run *)",
+      "Bash(where java *)",
+      "Bash(java -version)",
+      "Bash(where node *)",
+      "Bash(where python *)",
+      "Bash(where ruby *)",
+      "Bash(ruby --version)",
+      "Bash(where php *)",
+      "Bash(curl -s -X POST http://localhost:3001/api/run -H 'Content-Type: application/json' -d '{\"code\":\"const g = \\(n: string\\): string => `Hi ${n}!`; console.log\\(g\\('\\\\''TypeScript'\\\\''\\)\\);\",\"language\":\"typescript\"}')",
+      "Bash(grep -v \".jsx:.*//\\\\|node_modules\")",
+      "Bash(gh auth *)",
+      "Bash(git add *)"
+    ]
+  }
+}

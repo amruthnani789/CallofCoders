@@ -1,0 +1,9 @@
+{
+  "name": "call-of-coders",
+  "version": "1.0.0",
+  "scripts": {
+    "backend": "cd backend && node src/index.js",
+    "frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && node src/db/seed.js"
+  }
+}
